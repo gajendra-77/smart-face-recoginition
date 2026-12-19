@@ -1,0 +1,8 @@
+
+streamlit
+deepface
+tensorflow
+opencv-contrib-python-headless<5
+numpy
+pandas
+Pillow
