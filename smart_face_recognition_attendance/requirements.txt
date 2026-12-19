@@ -1,0 +1,6 @@
+
+streamlit
+deepface
+numpy
+pandas
+Pillow
